@@ -1,0 +1,35 @@
+double findMedianSortedArrays(int* nums1, int nums1Size, int* nums2, int nums2Size) {
+    void megre(int a[],int n1,int b[],int n2){
+        int i=0;
+        int j=0;
+        int temp[100];
+        int k=0;
+        
+        while(i<=n1 && J<=n2){
+            if(a[i]<b[j]){
+                temp[k]=a[i];
+                i++;
+                k++;
+            }
+            else{
+                temp[k]=a[j];
+                j++;
+                k++;
+            }
+        }
+
+        while(i<=n1){
+                temp[k]=a[i];
+                i++;
+                k++;
+            }
+        while(j<=n2){
+                temp[k]=a[j];
+                j++;
+                k++;
+            }
+        
+        
+
+    }
+}
